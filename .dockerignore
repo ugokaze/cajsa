@@ -1,0 +1,36 @@
+# Deps
+**/node_modules
+
+# Output
+.output
+.vercel
+.netlify
+.wrangler
+.cloudflare
+.svelte-kit
+build
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Tests
+test-results
+playwright-report
+blob-report
+
+# Repo and tooling
+.git
+.github
+.vscode
+Dockerfile
+.dockerignore
+*.log
