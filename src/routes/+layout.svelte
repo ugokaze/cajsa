@@ -1,6 +1,7 @@
 <script lang="ts">
 	import favicon from '#lib/assets/favicon.svg';
 	import type { LayoutProps } from './$types';
+	import 'virtual:uno.css';
 
 	let { children }: LayoutProps = $props();
 </script>
